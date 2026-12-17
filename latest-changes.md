@@ -2,16 +2,18 @@
 
 _Projects that have a higher project-quality score compared to the last update. There might be a variety of reasons, such as increased downloads or code activity._
 
-- <b><a href="https://github.com/Genesis-Embodied-AI/genesis-world">Genesis</a></b> (🥇32 ·  ⭐ 30K · 📈) - Simulation platform for general-purpose robotics & embodied AI learning. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://www.cyberbotics.com/">Webots</a></b> (🥇31 ·  ⭐ 4.8K · 📈) - Webots Robot Simulator. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://cyberbotics.com/">Wren (Webots)</a></b> (🥇31 ·  ⭐ 4.8K · 📈) - Webots Robot Simulator. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://robosimstudio.github.io/">RoboSimStudio</a></b> (🥉10 ·  ⭐ 760 · 🐣) - An open agentic toolkit for physics-based Real2Sim of Robot Manipulation Tasks. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/tjards/multi-agent_sim">multi-agent_sim</a></b> (🥉9 ·  ⭐ 47 · 📈) - Fully open architecture implementation of modern multi-agent swarming techniques. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/microsoft/AirSim">airsim</a></b> (🥇32 ·  ⭐ 19K · 📈) - Open source simulator for autonomous vehicles built on Unreal Engine / Unity, from Microsoft AI & Research. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://highway-env.farama.org/">HighwayEnv</a></b> (🥇27 ·  ⭐ 3.4K · 📈) - A collection of environments for autonomous driving and tactical decision-making tasks. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide">AutonomousVehicleControlBeginnersGuide</a></b> (🥈24 ·  ⭐ 2K · 📈) - Learn autonomous driving by building it: Python simulations and an open textbook where one self-driving system grows.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/jjshoots/PyFlyt">PyFlyt</a></b> (🥇23 ·  ⭐ 270 · 📈) - UAV Flight Simulator for Reinforcement Learning Research. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/moos-ivp/moos-ivp">Moos-ivp</a></b> (🥇15 ·  ⭐ 100 · 📈) - MOOS-IvP is a set of modules for providing autonomy on robotic platforms, in particular autonomous marine vehicles. <code><a href="https://tldrlegal.com/search?q=GPLv3%20LGPLv3%20and%20Commercial">GPLv3 LGPLv3 and Commercial</a></code>
 
 ## 📉 Trending Down
 
 _Projects that have a lower project-quality score compared to the last update. There might be a variety of reasons such as decreased downloads or code activity._
 
-- <b><a href="https://github.com/JSBSim-Team/jsbsim">JSBSim</a></b> (🥈24 ·  ⭐ 2.4K · 📉) - An open source flight dynamics & control software library. <code><a href="https://tldrlegal.com/search?q=LGPL-2.1">LGPL-2.1</a></code>
-- <b><a href="https://avslab.github.io/bsk_rl/">BSK-RL</a></b> (🥉16 ·  ⭐ 130 · 📉) - RL environments and tools for spacecraft autonomy research, built on Basilisk. Developed by the AVS Lab. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://godotengine.org/">Godot</a></b> (🥇44 ·  ⭐ 120K · 📉) - Godot Engine Multi-platform 2D and 3D game engine. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="http://pyrender.readthedocs.io/">PyRender</a></b> (🥉25 ·  ⭐ 1.5K · 💤) - Easy-to-use glTF 2.0-compliant OpenGL renderer for visualization of 3D scenes. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://unrealzoo.site/">UnrealZoo</a></b> (🥉11 ·  ⭐ 380 · 📉) - [ICCV 2025 Highlights] Large-scale photo-realistic virtual worlds for embodied AI. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="http://robwork.dk/">Robwork</a></b> (🥉8 ·  ⭐ 33 · 💤) - RobWork is a collection of C++ libraries for simulation and control of robot systems, see http://robwork.dk To get.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
 
