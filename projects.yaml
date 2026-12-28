@@ -917,3 +917,8 @@ projects:
      github_id: robosimstudio/robosimstudio
      homepage: https://robosimstudio.github.io/
      category: robotics
+   - name: Kestrel Autonomy
+     github_id: Darthh/kestrel-autonomy
+     homepage: https://kestrel-autonomy.com/
+     category: aerial
+     license: MIT
