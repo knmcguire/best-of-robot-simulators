@@ -71,17 +71,17 @@ With:
 
 _Generic simulators, tools or SDKs made for robotics_
 
-<details><summary><b><a href="https://mujoco.org/">mujoco</a></b> (🥇40 ·  ⭐ 19K) - Multi-Joint dynamics with Contact. A general purpose physics simulator. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://mujoco.org/">mujoco</a></b> (🥇41 ·  ⭐ 19K · 📈) - Multi-Joint dynamics with Contact. A general purpose physics simulator. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/google-deepmind/mujoco) (👨‍💻 210 · 🔀 2.3K · 📥 1.8M · 📦 6.6K · 📋 2.1K - 8% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/google-deepmind/mujoco) (👨‍💻 210 · 🔀 2.3K · 📥 1.8M · 📦 6.6K · 📋 2.1K - 8% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/google-deepmind/mujoco
 	```
 </details>
-<details><summary><b><a href="https://www.cyberbotics.com/">Webots</a></b> (🥇32 ·  ⭐ 4.8K · 📈) - Webots Robot Simulator. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://www.cyberbotics.com/">Webots</a></b> (🥇32 ·  ⭐ 4.9K) - Webots Robot Simulator. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/cyberbotics/webots) (👨‍💻 170 · 🔀 2K · 📥 2.1M · 📋 1.9K - 10% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/cyberbotics/webots) (👨‍💻 170 · 🔀 2K · 📥 2.1M · 📋 1.9K - 10% open · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/cyberbotics/webots
@@ -89,45 +89,45 @@ _Generic simulators, tools or SDKs made for robotics_
 </details>
 <details><summary><b><a href="https://o3de.org/">O3DE for Robotics</a></b> (🥇31 ·  ⭐ 10K) - Open 3D Engine (O3DE) is an Apache 2.0-licensed multi-platform 3D engine that enables developers and content creators.. <code><a href="https://tldrlegal.com/search?q=MIT%20and%20Apache-2">MIT and Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/o3de/o3de) (👨‍💻 360 · 🔀 2.6K · 📥 15K · 📋 8.1K - 42% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/o3de/o3de) (👨‍💻 360 · 🔀 2.6K · 📥 15K · 📋 8.1K - 42% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/o3de/o3de
 	```
 </details>
-<details><summary><b><a href="https://newton-physics.github.io/newton/">Newton (Physics)</a></b> (🥈29 ·  ⭐ 6.2K) - An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting roboticists.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://newton-physics.github.io/newton/">Newton (Physics)</a></b> (🥈29 ·  ⭐ 6.3K) - An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting roboticists.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/newton-physics/newton) (👨‍💻 180 · 🔀 850 · 📥 390 · 📋 2.1K - 16% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/newton-physics/newton) (👨‍💻 180 · 🔀 890 · 📥 410 · 📋 2.1K - 16% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/newton-physics/newton
 	```
 </details>
-<details><summary><b><a href="https://gazebosim.org/home">Gazebo</a></b> (🥈22 ·  ⭐ 1.6K) - Open source robotics simulator. The latest version of Gazebo. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://gazebosim.org/home">Gazebo</a></b> (🥈22 ·  ⭐ 1.7K) - Open source robotics simulator. The latest version of Gazebo. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/gazebosim/gz-sim) (👨‍💻 220 · 🔀 550 · 📋 1.2K - 42% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/gazebosim/gz-sim) (👨‍💻 220 · 🔀 560 · 📋 1.2K - 43% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/gazebosim/gz-sim
 	```
 </details>
-<details><summary><b><a href="https://openrave.org/">OpenRAVE</a></b> (🥈19 ·  ⭐ 830) - Open Robotics Automation Virtual Environment: An environment for testing, developing, and deploying robotics motion.. <code><a href="https://tldrlegal.com/search?q=Apache-2%20and%20LGPL-3">Apache-2 and LGPL-3</a></code></summary>
-
-- [GitHub](https://github.com/rdiankov/openrave) (👨‍💻 130 · 🔀 340 · 📋 520 - 57% open · ⏱️ 02.10.2026):
-
-	```
-	git clone https://github.com/rdiankov/openrave
-	```
-</details>
 <details><summary><b><a href="https://developer.nvidia.com/isaac/sim">NVIDIA Isaac Sim</a></b> (🥈18 ·  ⭐ 4.7K) - NVIDIA Isaac Sim is an open-source application on NVIDIA Omniverse for developing, simulating, and testing AI-driven.. <code><a href="https://tldrlegal.com/search?q=Apache%202.0%20and%20NVIDIA%20Omniverse%20License%20Agreement">Apache 2.0 and NVIDIA Omniverse License Agreement</a></code></summary>
 
-- [GitHub](https://github.com/isaac-sim/IsaacSim) (👨‍💻 7 · 🔀 620 · 📋 590 - 6% open · ⏱️ 18.12.2026):
+- [GitHub](https://github.com/isaac-sim/IsaacSim) (👨‍💻 7 · 🔀 620 · 📋 600 - 6% open · ⏱️ 18.12.2026):
 
 	```
 	git clone https://github.com/isaac-sim/IsaacSim
 	```
 </details>
-<details><summary><b><a href="https://github.com/Unity-Technologies/Unity-Robotics-Hub">Unity Robotics Hub</a></b> (🥈17 ·  ⭐ 2.6K · 📉) - Central repository for tools, tutorials, resources, and documentation for robotics simulation in Unity. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://openrave.org/">OpenRAVE</a></b> (🥈18 ·  ⭐ 830 · 📉) - Open Robotics Automation Virtual Environment: An environment for testing, developing, and deploying robotics motion.. <code><a href="https://tldrlegal.com/search?q=Apache-2%20and%20LGPL-3">Apache-2 and LGPL-3</a></code></summary>
+
+- [GitHub](https://github.com/rdiankov/openrave) (👨‍💻 130 · 🔀 340 · 📋 520 - 56% open · ⏱️ 02.10.2026):
+
+	```
+	git clone https://github.com/rdiankov/openrave
+	```
+</details>
+<details><summary><b><a href="https://github.com/Unity-Technologies/Unity-Robotics-Hub">Unity Robotics Hub</a></b> (🥈17 ·  ⭐ 2.6K) - Central repository for tools, tutorials, resources, and documentation for robotics simulation in Unity. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
 - [GitHub](https://github.com/Unity-Technologies/Unity-Robotics-Hub) (👨‍💻 15 · 🔀 470 · 📋 200 - 26% open · ⏱️ 22.09.2026):
 
@@ -137,7 +137,7 @@ _Generic simulators, tools or SDKs made for robotics_
 </details>
 <details><summary><b><a href="https://github.com/RobotecAI/ros2-for-unity">Ros2 For Unity</a></b> (🥉15 ·  ⭐ 640) - High-performance ROS2 solution for Unity3D. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/RobotecAI/ros2-for-unity) (👨‍💻 13 · 🔀 75 · 📥 8.5K · 📋 98 - 43% open · ⏱️ 16.12.2026):
+- [GitHub](https://github.com/RobotecAI/ros2-for-unity) (👨‍💻 13 · 🔀 75 · 📥 8.6K · 📋 98 - 43% open · ⏱️ 16.12.2026):
 
 	```
 	git clone https://github.com/RobotecAI/ros2-for-unity
@@ -153,7 +153,7 @@ _Generic simulators, tools or SDKs made for robotics_
 </details>
 <details><summary><b><a href="http://coppeliarobotics.com/">CoppeliaSim core library</a></b> (🥉15 ·  ⭐ 160) - CoppeliaSim core library. <code><a href="https://tldrlegal.com/search?q=gnu-gpl">gnu-gpl</a></code></summary>
 
-- [GitHub](https://github.com/CoppeliaRobotics/coppeliaSimLib) (👨‍💻 3 · 🔀 42 · 📋 22 - 4% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/CoppeliaRobotics/coppeliaSimLib) (👨‍💻 3 · 🔀 42 · 📋 22 - 4% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/CoppeliaRobotics/coppeliaSimLib
@@ -167,9 +167,9 @@ _Generic simulators, tools or SDKs made for robotics_
 	git clone https://github.com/code-iai/ROSIntegration
 	```
 </details>
-<details><summary><b><a href="https://gears.aposteriori.com.sg/">Gears</a></b> (🥉12 ·  ⭐ 93) - Generic Educational Robotics Simulator. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code></summary>
+<details><summary><b><a href="https://gears.aposteriori.com.sg/">Gears</a></b> (🥉12 ·  ⭐ 94) - Generic Educational Robotics Simulator. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code></summary>
 
-- [GitHub](https://github.com/QuirkyCort/gears) (👨‍💻 14 · 🔀 60 · 📋 90 - 15% open · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/QuirkyCort/gears) (👨‍💻 14 · 🔀 60 · 📋 90 - 15% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/QuirkyCort/gears
@@ -177,15 +177,15 @@ _Generic simulators, tools or SDKs made for robotics_
 </details>
 <details><summary><b><a href="https://urlab-sim.github.io/UnrealRoboticsLab/">Unreal Robotics Lab</a></b> (🥉11 ·  ⭐ 590) - A high-fidelity, open-source robotics simulator integrating Unreal Engines photorealistic rendering with MuJoCos.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/URLab-Sim/UnrealRoboticsLab) (👨‍💻 3 · 🔀 70 · 📋 23 - 26% open · ⏱️ 08.08.2026):
+- [GitHub](https://github.com/URLab-Sim/UnrealRoboticsLab) (👨‍💻 3 · 🔀 69 · 📋 23 - 26% open · ⏱️ 08.08.2026):
 
 	```
 	git clone https://github.com/URLab-Sim/UnrealRoboticsLab
 	```
 </details>
-<details><summary><b><a href="https://robosimstudio.github.io/">RoboSimStudio</a></b> (🥉10 ·  ⭐ 780 · 🐣) - An open agentic toolkit for physics-based Real2Sim of Robot Manipulation Tasks. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://robosimstudio.github.io/">RoboSimStudio</a></b> (🥉10 ·  ⭐ 790 · 🐣) - An open agentic toolkit for physics-based Real2Sim of Robot Manipulation Tasks. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/robosimstudio/robosimstudio) (👨‍💻 3 · 🔀 55 · ⏱️ 08.12.2026):
+- [GitHub](https://github.com/robosimstudio/robosimstudio) (👨‍💻 3 · 🔀 57 · ⏱️ 08.12.2026):
 
 	```
 	git clone https://github.com/robosimstudio/robosimstudio
@@ -193,7 +193,7 @@ _Generic simulators, tools or SDKs made for robotics_
 </details>
 <details><summary><b><a href="http://robwork.dk/">Robwork</a></b> (🥉8 ·  ⭐ 33 · 💤) - RobWork is a collection of C++ libraries for simulation and control of robot systems, see http://robwork.dk To get.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitLab](https://gitlab.com/sdurobotics/RobWork) (🔀 110 · 📋 110 - 15% open · ⏱️ 07.04.2016):
+- [GitLab](https://gitlab.com/sdurobotics/RobWork) (🔀 81 · 📋 110 - 15% open · ⏱️ 07.04.2016):
 
 	```
 	git clone https://gitlab.com/sdurobotics/RobWork
@@ -248,9 +248,9 @@ _Generic simulators, tools or SDKs made for robotics_
 
 _Robotic simulators that only work in a 2D environment, for instance navigation_
 
-<details><summary><b><a href="https://ir-sim.readthedocs.io/en">IR-SIM</a></b> (🥇26 ·  ⭐ 1.3K · 📈) - [ICLR 2027] IR-SIM: A Lightweight Declarative Simulator for Navigation Learning and Benchmarking. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://ir-sim.readthedocs.io/en">IR-SIM</a></b> (🥇26 ·  ⭐ 1.3K) - [ICLR 2027] IR-SIM: A Lightweight Declarative Simulator for Navigation Learning and Benchmarking. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/hanruihua/ir-sim) (👨‍💻 16 · 🔀 160 · 📦 17 · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/hanruihua/ir-sim) (👨‍💻 17 · 🔀 160 · 📦 17 · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/hanruihua/ir-sim
@@ -260,35 +260,35 @@ _Robotic simulators that only work in a 2D environment, for instance navigation_
 	pip install ir-sim
 	```
 </details>
-<details><summary><b><a href="https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide">AutonomousVehicleControlBeginnersGuide</a></b> (🥈23 ·  ⭐ 2K · 📉) - Learn autonomous driving by building it: Python simulations and an open textbook where one self-driving system grows.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide">AutonomousVehicleControlBeginnersGuide</a></b> (🥈23 ·  ⭐ 2.1K) - Learn autonomous driving by building it: Python simulations and an open textbook where one self-driving system grows.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide) (👨‍💻 100 · 🔀 400 · 📋 300 - 30% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide) (👨‍💻 110 · 🔀 420 · 📋 310 - 31% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide
 	```
 </details>
-<details><summary><b><a href="https://github.com/MRPT/mvsim">mvsim</a></b> (🥈20 ·  ⭐ 420) - Vehicle and mobile robotics simulator. C++ & Python API. Use it as a standalone application or via ROS 1 or ROS 2. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://pyrobosim.readthedocs.io/">pyrobosim</a></b> (🥈21 ·  ⭐ 390 · 📈) - 2D mobile robot simulator for behavior prototyping with optional ROS 2 interface. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/MRPT/mvsim) (👨‍💻 10 · 🔀 63 · 📋 39 - 10% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/sea-bass/pyrobosim) (👨‍💻 28 · 🔀 82 · 📦 9 · 📋 130 - 3% open · ⏱️ 28.12.2026):
+
+	```
+	git clone https://github.com/sea-bass/pyrobosim
+	```
+- [PyPi](https://pypi.org/project/pyrobosim) (📥 900 / month):
+	```
+	pip install pyrobosim
+	```
+</details>
+<details><summary><b><a href="https://github.com/MRPT/mvsim">mvsim</a></b> (🥉20 ·  ⭐ 430) - Vehicle and mobile robotics simulator. C++ & Python API. Use it as a standalone application or via ROS 1 or ROS 2. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+
+- [GitHub](https://github.com/MRPT/mvsim) (👨‍💻 11 · 🔀 63 · 📋 39 - 10% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/MRPT/mvsim
 	```
 </details>
-<details><summary><b><a href="https://pyrobosim.readthedocs.io/">pyrobosim</a></b> (🥈20 ·  ⭐ 390) - 2D mobile robot simulator for behavior prototyping with optional ROS 2 interface. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
-
-- [GitHub](https://github.com/sea-bass/pyrobosim) (👨‍💻 25 · 🔀 77 · 📦 9 · 📋 130 - 3% open · ⏱️ 23.12.2026):
-
-	```
-	git clone https://github.com/sea-bass/pyrobosim
-	```
-- [PyPi](https://pypi.org/project/pyrobosim) (📥 500 / month):
-	```
-	pip install pyrobosim
-	```
-</details>
-<details><summary><b><a href="https://flatland-simulator.readthedocs.io/">Flatland</a></b> (🥉13 ·  ⭐ 120) - A 2D robot simulator for ROS. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://flatland-simulator.readthedocs.io/">Flatland</a></b> (🥉14 ·  ⭐ 120 · 📈) - A 2D robot simulator for ROS. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
 - [GitHub](https://github.com/avidbots/flatland) (👨‍💻 15 · 🔀 44 · 📋 26 - 19% open · ⏱️ 25.09.2026):
 
@@ -320,17 +320,17 @@ _Robotic simulators that only work in a 2D environment, for instance navigation_
 
 _Simulator frameworks made especially for aerial robotics_
 
-<details><summary><b><a href="https://iamaisim.github.io/ProjectAirSim/">Project AirSim</a></b> (🥇24 ·  ⭐ 980) - Project AirSim is Microsofts evolution of AirSim, an advanced simulation platform for building, training, and testing.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://iamaisim.github.io/ProjectAirSim/">Project AirSim</a></b> (🥇24 ·  ⭐ 1K) - Project AirSim is Microsofts evolution of AirSim, an advanced simulation platform for building, training, and testing.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/iamaisim/ProjectAirSim) (👨‍💻 25 · 🔀 190 · 📥 25K · 📋 77 - 55% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/iamaisim/ProjectAirSim) (👨‍💻 26 · 🔀 200 · 📥 26K · 📋 77 - 55% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/iamaisim/ProjectAirSim
 	```
 </details>
-<details><summary><b><a href="https://cosys-lab.github.io/Cosys-AirSim/">Cosys-AirSim</a></b> (🥇23 ·  ⭐ 460) - Cosys-AirSim is a simulator for drones, cars, robots and their sensors built on Unreal Engine with an extensive API. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://cosys-lab.github.io/Cosys-AirSim/">Cosys-AirSim</a></b> (🥇23 ·  ⭐ 470) - Cosys-AirSim is a simulator for drones, cars, robots and their sensors built on Unreal Engine with an extensive API. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/Cosys-Lab/Cosys-AirSim) (👨‍💻 270 · 🔀 150 · 📥 23K · 📋 94 - 40% open · ⏱️ 14.12.2026):
+- [GitHub](https://github.com/Cosys-Lab/Cosys-AirSim) (👨‍💻 270 · 🔀 150 · 📥 24K · 📋 94 - 40% open · ⏱️ 14.12.2026):
 
 	```
 	git clone https://github.com/Cosys-Lab/Cosys-AirSim
@@ -338,7 +338,7 @@ _Simulator frameworks made especially for aerial robotics_
 </details>
 <details><summary><b><a href="https://github.com/jjshoots/PyFlyt">PyFlyt</a></b> (🥇23 ·  ⭐ 270) - UAV Flight Simulator for Reinforcement Learning Research. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/jjshoots/PyFlyt) (👨‍💻 14 · 🔀 47 · 📦 41 · 📋 62 - 20% open · ⏱️ 10.12.2026):
+- [GitHub](https://github.com/jjshoots/PyFlyt) (👨‍💻 14 · 🔀 50 · 📦 41 · 📋 62 - 20% open · ⏱️ 10.12.2026):
 
 	```
 	git clone https://github.com/jjshoots/PyFlyt
@@ -348,9 +348,9 @@ _Simulator frameworks made especially for aerial robotics_
 	pip install pyflyt
 	```
 </details>
-<details><summary><b><a href="https://github.com/JacopoPan/aerial-autonomy-stack">Aerial Autonomy Stack</a></b> (🥈21 ·  ⭐ 680) - An open harness to simulate and deploy PX4/ArduPilot/Betaflight perception-based drone swarms with ROS2, YOLO, NVIDIA.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/JacopoPan/aerial-autonomy-stack">Aerial Autonomy Stack</a></b> (🥈21 ·  ⭐ 690) - An open harness to simulate and deploy PX4/ArduPilot/Betaflight perception-based drone swarms with ROS2, YOLO, NVIDIA.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/JacopoPan/aerial-autonomy-stack) (👨‍💻 9 · 🔀 120 · 📥 2.3K · 📋 30 - 23% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/JacopoPan/aerial-autonomy-stack) (👨‍💻 9 · 🔀 120 · 📥 2.4K · 📋 31 - 16% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/JacopoPan/aerial-autonomy-stack
@@ -366,7 +366,7 @@ _Simulator frameworks made especially for aerial robotics_
 </details>
 <details><summary><b><a href="https://learnsyslab.github.io/gym-pybullet-drones/">Gym Pybullet Drones</a></b> (🥈19 ·  ⭐ 2.3K) - PyBullet Gymnasium environments for single and multi-agent reinforcement learning of quadcopter control. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/learnsyslab/gym-pybullet-drones) (👨‍💻 32 · 🔀 560 · 📋 230 - 49% open · ⏱️ 19.12.2026):
+- [GitHub](https://github.com/learnsyslab/gym-pybullet-drones) (👨‍💻 37 · 🔀 570 · 📋 230 - 48% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/learnsyslab/gym-pybullet-drones
@@ -382,13 +382,13 @@ _Simulator frameworks made especially for aerial robotics_
 </details>
 <details><summary><b><a href="https://uzh-rpg.github.io/flightmare/">Flightmare</a></b> (🥈17 ·  ⭐ 1.5K · 💤) - An Open Flexible Quadrotor Simulator. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/uzh-rpg/flightmare) (👨‍💻 7 · 🔀 400 · 📥 7.6K · 📋 180 - 65% open · ⏱️ 15.05.2023):
+- [GitHub](https://github.com/uzh-rpg/flightmare) (👨‍💻 7 · 🔀 400 · 📥 7.7K · 📋 180 - 65% open · ⏱️ 15.05.2023):
 
 	```
 	git clone https://github.com/uzh-rpg/flightmare
 	```
 </details>
-<details><summary><b><a href="https://learnsyslab.github.io/crazyflow/">Crazyflow</a></b> (🥈17 ·  ⭐ 220 · 📉) - Scalable drone simulation using JAX. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://learnsyslab.github.io/crazyflow/">Crazyflow</a></b> (🥈17 ·  ⭐ 230) - Scalable drone simulation using JAX. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/learnsyslab/crazyflow) (👨‍💻 15 · 🔀 49 · 📦 2 · 📋 70 - 15% open · ⏱️ 14.12.2026):
 
@@ -428,7 +428,7 @@ _Simulator frameworks made especially for aerial robotics_
 	git clone https://github.com/PX4/jMAVSim
 	```
 </details>
-<details><summary><b><a href="https://ntnu-arl.github.io/aerial_gym_simulator/">Aerial Gym Simulator</a></b> (🥉13 ·  ⭐ 790) - Aerial Gym Simulator - Isaac Gym Simulator for Aerial Robots. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://ntnu-arl.github.io/aerial_gym_simulator/">Aerial Gym Simulator</a></b> (🥉13 ·  ⭐ 800) - Aerial Gym Simulator - Isaac Gym Simulator for Aerial Robots. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
 - [GitHub](https://github.com/ntnu-arl/aerial_gym_simulator) (👨‍💻 4 · 🔀 120 · 📋 48 - 27% open · ⏱️ 28.06.2026):
 
@@ -446,7 +446,7 @@ _Simulator frameworks made especially for aerial robotics_
 </details>
 <details><summary><b><a href="https://github.com/spencerfolk/rotorpy">rotorpy</a></b> (🥉13 ·  ⭐ 340) - A multirotor simulator with aerodynamics for education and research. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/spencerfolk/rotorpy) (👨‍💻 10 · 🔀 65 · 📥 37 · 📋 27 - 25% open · ⏱️ 07.09.2026):
+- [GitHub](https://github.com/spencerfolk/rotorpy) (👨‍💻 10 · 🔀 67 · 📥 37 · 📋 27 - 25% open · ⏱️ 07.09.2026):
 
 	```
 	git clone https://github.com/spencerfolk/rotorpy
@@ -454,7 +454,7 @@ _Simulator frameworks made especially for aerial robotics_
 </details>
 <details><summary><b><a href="https://pterolabs.ai/">PteroSim</a></b> (🥉12 ·  ⭐ 170) - UAV simulator on Unreal Engine 5 with JSBSim flight dynamics, PX4 and ArduPilot SITL, and a gRPC API with a Python SDK.. <code><a href="https://tldrlegal.com/search?q=proprietary">proprietary</a></code></summary>
 
-- [GitHub](https://github.com/PteroLabsAI/PteroSim-UAV-Simulator) (🔀 31 · 📥 610 · ⏱️ 08.11.2026):
+- [GitHub](https://github.com/PteroLabsAI/PteroSim-UAV-Simulator) (🔀 32 · 📥 660 · ⏱️ 08.11.2026):
 
 	```
 	git clone https://github.com/PteroLabsAI/PteroSim-UAV-Simulator
@@ -470,7 +470,7 @@ _Simulator frameworks made especially for aerial robotics_
 </details>
 <details><summary><b><a href="https://github.com/ctu-mrs/mrs_uav_flightforge_simulator">FlightForge</a></b> (🥉11 ·  ⭐ 55) - ROS counterpart for the FlightForge UAV simulator. <code><a href="https://tldrlegal.com/search?q=GLP-2.0">GLP-2.0</a></code></summary>
 
-- [GitHub](https://github.com/ctu-mrs/mrs_uav_flightforge_simulator) (👨‍💻 11 · 🔀 10 · 📋 4 - 25% open · ⏱️ 15.12.2026):
+- [GitHub](https://github.com/ctu-mrs/mrs_uav_flightforge_simulator) (👨‍💻 11 · 🔀 10 · 📋 4 - 25% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/ctu-mrs/mrs_uav_flightforge_simulator
@@ -478,7 +478,7 @@ _Simulator frameworks made especially for aerial robotics_
 </details>
 <details><summary><b><a href="https://github.com/kousheekc/isaac_drone_racer">Isaac Drone Racer</a></b> (🥉10 ·  ⭐ 200) - Isaac Drone Racer is a reinforcement learning framework for high speed autonomous drone racing, built on top of.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/kousheekc/isaac_drone_racer) (🔀 44 · ⏱️ 04.12.2025):
+- [GitHub](https://github.com/kousheekc/isaac_drone_racer) (🔀 43 · ⏱️ 04.12.2025):
 
 	```
 	git clone https://github.com/kousheekc/isaac_drone_racer
@@ -491,14 +491,14 @@ _Simulator frameworks made especially for aerial robotics_
 	```
 	git clone https://github.com/GongXudong/fly-craft
 	```
-- [PyPi](https://pypi.org/project/flycraft) (📥 150 / month):
+- [PyPi](https://pypi.org/project/flycraft) (📥 160 / month):
 	```
 	pip install flycraft
 	```
 </details>
-<details><summary><b><a href="https://www.flightgear.org/">Flightgear</a></b> (🥉8 ·  ⭐ 85 · 💤) - FlightGear open-source flight simulator [flightgear.org](https://www.flightgear.org). <code><a href="https://tldrlegal.com/search?q=gnu-gpl2">gnu-gpl2</a></code></summary>
+<details><summary><b><a href="https://www.flightgear.org/">Flightgear</a></b> (🥉8 ·  ⭐ 86 · 💤) - FlightGear open-source flight simulator [flightgear.org](https://www.flightgear.org). <code><a href="https://tldrlegal.com/search?q=gnu-gpl2">gnu-gpl2</a></code></summary>
 
-- [GitLab](https://gitlab.com/flightgear/flightgear) (🔀 130 · 📋 750 - 34% open · ⏱️ 04.03.2015):
+- [GitLab](https://gitlab.com/flightgear/flightgear) (🔀 100 · 📋 760 - 35% open · ⏱️ 04.03.2015):
 
 	```
 	git clone https://gitlab.com/flightgear/flightgear
@@ -506,13 +506,13 @@ _Simulator frameworks made especially for aerial robotics_
 </details>
 <details><summary><b><a href="https://github.com/shupx/swarm_sync_sim">swarm_sync_sim</a></b> (🥉8 ·  ⭐ 26 · 💤) - swarm_sync_sim (also known as sss) is an ultra-lightweight, ROS-based simulator for robotic swarms, including.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/shupx/swarm_sync_sim) (👨‍💻 3 · 🔀 4 · ⏱️ 18.03.2025):
+- [GitHub](https://github.com/shupx/swarm_sync_sim) (👨‍💻 3 · 🔀 3 · ⏱️ 18.03.2025):
 
 	```
 	git clone https://github.com/shupx/swarm_sync_sim
 	```
 </details>
-<details><summary><b><a href="https://github.com/arplaboratory/RotorTM">RotorTM</a></b> (🥉7 ·  ⭐ 98 · 💤) -  <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code></summary>
+<details><summary><b><a href="https://github.com/arplaboratory/RotorTM">RotorTM</a></b> (🥉7 ·  ⭐ 99 · 💤) -  <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code></summary>
 
 - [GitHub](https://github.com/arplaboratory/RotorTM) (👨‍💻 3 · 🔀 16 · 📋 4 - 50% open · ⏱️ 09.06.2024):
 
@@ -522,7 +522,7 @@ _Simulator frameworks made especially for aerial robotics_
 </details>
 <details><summary><b><a href="https://optim.aero/px4silsimulink.html">optimAero PX4</a></b> (🥉7 ·  ⭐ 22) - PX4 Simulink Software-In-Loop Simulation | For the public domain (F16 + Hexarotor). <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code></summary>
 
-- [GitHub](https://github.com/optimAero/optimAeroPX4SIL) (🔀 9 · 📋 19 - 21% open · ⏱️ 13.02.2026):
+- [GitHub](https://github.com/optimAero/optimAeroPX4SIL) (🔀 9 · 📋 20 - 25% open · ⏱️ 13.02.2026):
 
 	```
 	git clone https://github.com/optimAero/optimAeroPX4SIL
@@ -602,13 +602,13 @@ _Simulator frameworks made especially for maritime robotics_
 </details>
 <details><summary><b><a href="https://github.com/moos-ivp/moos-ivp">Moos-ivp</a></b> (🥇15 ·  ⭐ 100) - MOOS-IvP is a set of modules for providing autonomy on robotic platforms, in particular autonomous marine vehicles. <code><a href="https://tldrlegal.com/search?q=GPLv3%20LGPLv3%20and%20Commercial">GPLv3 LGPLv3 and Commercial</a></code></summary>
 
-- [GitHub](https://github.com/moos-ivp/moos-ivp) (👨‍💻 20 · 🔀 44 · 📋 16 - 31% open · ⏱️ 13.12.2026):
+- [GitHub](https://github.com/moos-ivp/moos-ivp) (👨‍💻 20 · 🔀 45 · 📋 16 - 31% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/moos-ivp/moos-ivp
 	```
 </details>
-<details><summary><b><a href="https://stonefish.readthedocs.io/">Stonefish</a></b> (🥈14 ·  ⭐ 350) - Stonefish - an advanced C++ simulation library designed for (but not limited to) marine robotics. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code></summary>
+<details><summary><b><a href="https://stonefish.readthedocs.io/">Stonefish</a></b> (🥈14 ·  ⭐ 360) - Stonefish - an advanced C++ simulation library designed for (but not limited to) marine robotics. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code></summary>
 
 - [GitHub](https://github.com/patrykcieslak/stonefish) (👨‍💻 13 · 🔀 85 · 📋 52 - 21% open · ⏱️ 20.11.2026):
 
@@ -634,7 +634,7 @@ _Simulator frameworks made especially for maritime robotics_
 </details>
 <details><summary><b><a href="https://github.com/smarc-project/smarc2">SMaRC 2</a></b> (🥈14 ·  ⭐ 23) - smarc ros2-humble main repository. <code><a href="https://tldrlegal.com/search?q=BSD-3-Clause%20and%20MIT">BSD-3-Clause and MIT</a></code></summary>
 
-- [GitHub](https://github.com/smarc-project/smarc2) (👨‍💻 35 · 🔀 46 · 📥 48 · 📋 45 - 6% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/smarc-project/smarc2) (👨‍💻 35 · 🔀 46 · 📥 51 · 📋 45 - 6% open · ⏱️ 23.12.2026):
 
 	```
 	git clone https://github.com/smarc-project/smarc2
@@ -687,15 +687,15 @@ _Simulator frameworks made especially for automotive_
 </details>
 <details><summary><b><a href="https://github.com/esmini/esmini">ESMINI</a></b> (🥈25 ·  ⭐ 960) - a basic OpenSCENARIO player. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code></summary>
 
-- [GitHub](https://github.com/esmini/esmini) (👨‍💻 99 · 🔀 260 · 📥 80K · 📋 650 - 29% open · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/esmini/esmini) (👨‍💻 99 · 🔀 260 · 📥 88K · 📋 650 - 29% open · ⏱️ 21.12.2026):
 
 	```
 	git clone https://github.com/esmini/esmini
 	```
 </details>
-<details><summary><b><a href="https://github.com/autowarefoundation/AWSIM">AWSim</a></b> (🥉23 ·  ⭐ 770) - Open sourced digital twin simulator for Autoware. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/autowarefoundation/AWSIM">AWSim</a></b> (🥉23 ·  ⭐ 780) - Open sourced digital twin simulator for Autoware. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/autowarefoundation/AWSIM) (👨‍💻 37 · 🔀 120 · 📥 94K · 📋 130 - 17% open · ⏱️ 08.12.2026):
+- [GitHub](https://github.com/autowarefoundation/AWSIM) (👨‍💻 37 · 🔀 130 · 📥 94K · 📋 130 - 17% open · ⏱️ 08.12.2026):
 
 	```
 	git clone https://github.com/tier4/AWSIM
@@ -716,7 +716,7 @@ _Simulator frameworks made especially for space robotics_
 
 <details><summary><b><a href="https://github.com/AVSLab/basilisk">Basilisk</a></b> (🥇24 ·  ⭐ 440) - Astrodynamics simulation framework. <code><a href="http://bit.ly/3hkKRql">ISC</a></code></summary>
 
-- [GitHub](https://github.com/AVSLab/basilisk) (👨‍💻 140 · 🔀 160 · 📋 620 - 0% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/AVSLab/basilisk) (👨‍💻 140 · 🔀 160 · 📋 630 - 1% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/AVSLab/basilisk
@@ -724,7 +724,7 @@ _Simulator frameworks made especially for space robotics_
 </details>
 <details><summary><b><a href="https://github.com/nasa/astrobee">Astrobee</a></b> (🥈19 ·  ⭐ 1.4K) - NASA Astrobee Robot Software. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/nasa/astrobee) (👨‍💻 22 · 🔀 380 · 📋 210 - 7% open · ⏱️ 02.12.2025):
+- [GitHub](https://github.com/nasa/astrobee) (👨‍💻 22 · 🔀 380 · 📋 240 - 19% open · ⏱️ 02.12.2025):
 
 	```
 	git clone https://github.com/NASA/astrobee
@@ -732,7 +732,7 @@ _Simulator frameworks made especially for space robotics_
 </details>
 <details><summary><b><a href="https://github.com/OmniLRS/OmniLRS/wiki">OmiLRS</a></b> (🥈18 ·  ⭐ 290) - Omniverse Lunar Robotics Simulator. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/OmniLRS/OmniLRS) (👨‍💻 24 · 🔀 58 · 📋 47 - 27% open · ⏱️ 18.12.2026):
+- [GitHub](https://github.com/OmniLRS/OmniLRS) (👨‍💻 24 · 🔀 59 · 📋 47 - 27% open · ⏱️ 18.12.2026):
 
 	```
 	git clone https://github.com/OmniLRS/OmniLRS
@@ -756,7 +756,7 @@ _Simulator frameworks made especially for space robotics_
 </details>
 <details><summary><b><a href="https://github.com/PUTvision/LunarSim">LunarSim</a></b> (🥉5 ·  ⭐ 90 · 💤) - LunarSim: Lunar Rover Simulator Focused on High Visual Fidelity and ROS 2 Integration for Advanced Computer Vision.. <code><a href="https://tldrlegal.com/search?q=Missing">Missing</a></code></summary>
 
-- [GitHub](https://github.com/PUTvision/LunarSim) (👨‍💻 2 · 🔀 10 · 📥 740 · 📋 8 - 75% open · ⏱️ 07.12.2023):
+- [GitHub](https://github.com/PUTvision/LunarSim) (👨‍💻 2 · 🔀 10 · 📥 750 · 📋 8 - 75% open · ⏱️ 07.12.2023):
 
 	```
 	git clone https://github.com/PUTvision/LunarSim
@@ -772,69 +772,69 @@ _Simulations made for training for AI-agents like reinforcement learning_
 
 <details><summary><b><a href="https://gymnasium.farama.org/">Gymnasium</a></b> (🥇41 ·  ⭐ 13K) - A standard API for single-agent reinforcement learning environments, with popular reference environments and related.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/Farama-Foundation/Gymnasium) (👨‍💻 670 · 🔀 1.6K · 📦 25K · 📋 640 - 9% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/Farama-Foundation/Gymnasium) (👨‍💻 680 · 🔀 1.6K · 📦 25K · 📋 650 - 8% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/Farama-Foundation/Gymnasium
 	```
-- [PyPi](https://pypi.org/project/gymnasium) (📥 4.9M / month):
+- [PyPi](https://pypi.org/project/gymnasium) (📥 4.7M / month):
 	```
 	pip install gymnasium
 	```
 </details>
 <details><summary><b><a href="https://github.com/Genesis-Embodied-AI/genesis-world">Genesis</a></b> (🥇32 ·  ⭐ 31K) - Simulation platform for general-purpose robotics & embodied AI learning. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/Genesis-Embodied-AI/genesis-world) (👨‍💻 130 · 🔀 3K · 📦 140 · 📋 1.3K - 10% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/Genesis-Embodied-AI/genesis-world) (👨‍💻 130 · 🔀 3K · 📦 140 · 📋 1.3K - 10% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/Genesis-Embodied-AI/Genesis
 	```
 </details>
-<details><summary><b><a href="https://isaac-sim.github.io/IsaacLab">NVIDIA Isaac Sim Isaac Lab</a></b> (🥇31 ·  ⭐ 8.9K) - Unified framework for robot learning with multi-physics/renderer support. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://isaac-sim.github.io/IsaacLab">NVIDIA Isaac Sim Isaac Lab</a></b> (🥇31 ·  ⭐ 9K) - Unified framework for robot learning with multi-physics/renderer support. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/isaac-sim/IsaacLab) (👨‍💻 330 · 🔀 3.9K · 📥 2.6K · 📋 2.8K - 2% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/isaac-sim/IsaacLab) (👨‍💻 330 · 🔀 4K · 📥 2.8K · 📋 2.8K - 2% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/isaac-sim/IsaacLab
 	```
 </details>
-<details><summary><b><a href="https://robotics.farama.org/">Gymnasium Robotics</a></b> (🥇30 ·  ⭐ 1.9K) - A collection of robotics simulation environments for reinforcement learning. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://robotics.farama.org/">Gymnasium Robotics</a></b> (🥇31 ·  ⭐ 1.9K · 📈) - A collection of robotics simulation environments for reinforcement learning. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/Farama-Foundation/Gymnasium-Robotics) (👨‍💻 51 · 🔀 180 · 📦 370 · 📋 100 - 18% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/Farama-Foundation/Gymnasium-Robotics) (👨‍💻 55 · 🔀 190 · 📦 370 · 📋 100 - 17% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/Farama-Foundation/Gymnasium-Robotics
 	```
-- [PyPi](https://pypi.org/project/gymnasium-robotics) (📥 90K / month):
+- [PyPi](https://pypi.org/project/gymnasium-robotics) (📥 73K / month):
 	```
 	pip install gymnasium-robotics
 	```
 </details>
-<details><summary><b><a href="https://github.com/mujocolab/mjlab">mjlab</a></b> (🥈29 ·  ⭐ 3.6K) - Isaac Lab API, powered by MuJoCo-Warp, for RL and robotics research. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://metaworld.farama.org/">Metaworld</a></b> (🥈30 ·  ⭐ 1.9K · 📈) - Collections of robotics environments geared towards benchmarking multi-task and meta reinforcement learning. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/mujocolab/mjlab) (👨‍💻 83 · 🔀 590 · 📥 800 · 📋 360 - 10% open · ⏱️ 22.12.2026):
-
-	```
-	git clone https://github.com/mujocolab/mjlab
-	```
-- [PyPi](https://pypi.org/project/mjlab) (📥 170K / month):
-	```
-	pip install mjlab
-	```
-</details>
-<details><summary><b><a href="https://metaworld.farama.org/">Metaworld</a></b> (🥈29 ·  ⭐ 1.9K) - Collections of robotics environments geared towards benchmarking multi-task and meta reinforcement learning. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
-
-- [GitHub](https://github.com/Farama-Foundation/Metaworld) (👨‍💻 54 · 🔀 340 · 📦 140 · 📋 260 - 3% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/Farama-Foundation/Metaworld) (👨‍💻 56 · 🔀 350 · 📦 140 · 📋 260 - 3% open · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/Farama-Foundation/Metaworld
 	```
-- [PyPi](https://pypi.org/project/metaworld) (📥 27K / month):
+- [PyPi](https://pypi.org/project/metaworld) (📥 24K / month):
 	```
 	pip install metaworld
 	```
 </details>
-<details><summary><b><a href="https://ai2thor.allenai.org/">AI2-thor</a></b> (🥈24 ·  ⭐ 1.8K · 💤) - An open-source platform for Visual AI. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/mujocolab/mjlab">mjlab</a></b> (🥈29 ·  ⭐ 3.6K) - Isaac Lab API, powered by MuJoCo-Warp, for RL and robotics research. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+
+- [GitHub](https://github.com/mujocolab/mjlab) (👨‍💻 83 · 🔀 600 · 📥 960 · 📋 360 - 11% open · ⏱️ 22.12.2026):
+
+	```
+	git clone https://github.com/mujocolab/mjlab
+	```
+- [PyPi](https://pypi.org/project/mjlab) (📥 150K / month):
+	```
+	pip install mjlab
+	```
+</details>
+<details><summary><b><a href="https://ai2thor.allenai.org/">AI2-thor</a></b> (🥈24 ·  ⭐ 1.9K · 💤) - An open-source platform for Visual AI. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
 - [GitHub](https://github.com/allenai/ai2thor) (👨‍💻 53 · 🔀 290 · 📦 400 · 📋 650 - 42% open · ⏱️ 29.05.2025):
 
@@ -842,17 +842,17 @@ _Simulations made for training for AI-agents like reinforcement learning_
 	git clone https://github.com/allenai/ai2thor
 	```
 </details>
-<details><summary><b><a href="https://metadriverse.github.io/metadrive-simulator/">MetaDrive</a></b> (🥈23 ·  ⭐ 1.3K · 📈) - MetaDrive: Lightweight driving simulator for everyone. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://metadriverse.github.io/metadrive-simulator/">MetaDrive</a></b> (🥈23 ·  ⭐ 1.3K) - MetaDrive: Lightweight driving simulator for everyone. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/metadriverse/metadrive) (🔀 200 · 📥 140K · 📋 420 - 9% open · ⏱️ 19.12.2026):
+- [GitHub](https://github.com/metadriverse/metadrive) (🔀 200 · 📥 140K · 📋 430 - 9% open · ⏱️ 19.12.2026):
 
 	```
 	git clone https://github.com/metadriverse/metadrive/
 	```
 </details>
-<details><summary><b><a href="https://playground.mujoco.org/">MuJoCo playground</a></b> (🥈22 ·  ⭐ 2.4K) - An open-source library for sim and real robot demos curated by the MuJoCo team. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://playground.mujoco.org/">MuJoCo playground</a></b> (🥈22 ·  ⭐ 2.5K) - An open-source library for sim and real robot demos curated by the MuJoCo team. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/google-deepmind/mujoco_playground) (🔀 390 · 📋 190 - 11% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/google-deepmind/mujoco_playground) (🔀 400 · 📋 190 - 11% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/google-deepmind/mujoco_playground/
@@ -865,7 +865,7 @@ _Simulations made for training for AI-agents like reinforcement learning_
 	```
 	git clone https://github.com/ami-iit/jaxsim
 	```
-- [PyPi](https://pypi.org/project/jaxsim) (📥 4.2K / month):
+- [PyPi](https://pypi.org/project/jaxsim) (📥 2.1K / month):
 	```
 	pip install jaxsim
 	```
@@ -900,7 +900,7 @@ _Simulations made for training for AI-agents like reinforcement learning_
 </details>
 <details><summary><b><a href="https://sapien.ucsd.edu/">Sapien</a></b> (🥈20 ·  ⭐ 890) - SAPIEN Embodied AI Platform. <code>Unlicensed</code></summary>
 
-- [GitHub](https://github.com/haosulab/SAPIEN) (👨‍💻 20 · 🔀 89 · 📥 4.7K · 📦 280 · 📋 240 - 36% open · ⏱️ 08.10.2026):
+- [GitHub](https://github.com/haosulab/SAPIEN) (👨‍💻 20 · 🔀 90 · 📥 4.9K · 📦 280 · 📋 240 - 36% open · ⏱️ 08.10.2026):
 
 	```
 	git clone https://github.com/haosulab/SAPIEN
@@ -908,7 +908,7 @@ _Simulations made for training for AI-agents like reinforcement learning_
 </details>
 <details><summary><b><a href="https://maniskill.ai/">ManiSkill</a></b> (🥉19 ·  ⭐ 3.6K) - Manipulation Skill Framework, an open source GPU parallelized robotics simulator and benchmark. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/mani-skill/ManiSkill) (👨‍💻 70 · 🔀 560 · 📋 840 - 16% open · ⏱️ 02.08.2026):
+- [GitHub](https://github.com/mani-skill/ManiSkill) (👨‍💻 70 · 🔀 560 · 📋 850 - 16% open · ⏱️ 02.08.2026):
 
 	```
 	git clone https://github.com/haosulab/ManiSkill
@@ -916,7 +916,7 @@ _Simulations made for training for AI-agents like reinforcement learning_
 </details>
 <details><summary><b><a href="https://roboverseorg.github.io/">RoboVerse</a></b> (🥉18 ·  ⭐ 1.9K) - RoboVerse: Towards a Unified Platform, Dataset and Benchmark for Scalable and Generalizable Robot Learning. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/RoboVerseOrg/RoboVerse) (👨‍💻 53 · 🔀 180 · 📥 13 · 📋 180 - 33% open · ⏱️ 01.12.2026):
+- [GitHub](https://github.com/RoboVerseOrg/RoboVerse) (👨‍💻 53 · 🔀 180 · 📥 15 · 📋 180 - 33% open · ⏱️ 01.12.2026):
 
 	```
 	git clone https://github.com/RoboVerseOrg/RoboVerse
@@ -929,7 +929,7 @@ _Simulations made for training for AI-agents like reinforcement learning_
 	```
 	git clone https://github.com/duburcqa/jiminy
 	```
-- [PyPi](https://pypi.org/project/jiminy-py) (📥 4.8K / month):
+- [PyPi](https://pypi.org/project/jiminy-py) (📥 4.9K / month):
 	```
 	pip install jiminy-py
 	```
@@ -965,7 +965,7 @@ _Simulations made for training for AI-agents like reinforcement learning_
 	```
 	git clone https://github.com/kscalelabs/ksim
 	```
-- [PyPi](https://pypi.org/project/ksim) (📥 200 / month):
+- [PyPi](https://pypi.org/project/ksim) (📥 240 / month):
 	```
 	pip install ksim
 	```
@@ -988,7 +988,7 @@ _Simulations made for training for AI-agents like reinforcement learning_
 </details>
 <details><summary><b><a href="https://procthor.allenai.org/">ProcTHOR</a></b> (🥉14 ·  ⭐ 490 · 💤) - Scaling Embodied AI by Procedurally Generating Interactive 3D Houses. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/allenai/procthor) (👨‍💻 7 · 🔀 52 · 📦 14 · 📋 54 - 83% open · ⏱️ 14.12.2022):
+- [GitHub](https://github.com/allenai/procthor) (👨‍💻 7 · 🔀 53 · 📦 14 · 📋 54 - 83% open · ⏱️ 14.12.2022):
 
 	```
 	git clone https://github.com/allenai/procthor
@@ -1009,14 +1009,14 @@ _Simulations made for training for AI-agents like reinforcement learning_
 	```
 	git clone https://github.com/argonrobotics-ai/alloy
 	```
-- [PyPi](https://pypi.org/project/alloy-engine) (📥 720 / month):
+- [PyPi](https://pypi.org/project/alloy-engine) (📥 600 / month):
 	```
 	pip install alloy-engine
 	```
 </details>
 <details><summary><b><a href="https://github.com/axelbr/racecar_gym/">racecar_gym</a></b> (🥉12 ·  ⭐ 240 · 💤) - A gym environment for a miniature racecar using the pybullet physics engine. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/axelbr/racecar_gym) (🔀 40 · 📥 7.3K · ⏱️ 18.09.2023):
+- [GitHub](https://github.com/axelbr/racecar_gym) (🔀 41 · 📥 7.4K · ⏱️ 18.09.2023):
 
 	```
 	git clone https://github.com/axelbr/racecar_gym/
@@ -1046,7 +1046,7 @@ _Simulations made for training for AI-agents like reinforcement learning_
 	git clone https://github.com/benelot/pybullet-gym
 	```
 </details>
-<details><summary><b><a href="https://unrealzoo.site/">UnrealZoo</a></b> (🥉11 ·  ⭐ 380) - [ICCV 2025 Highlights] Large-scale photo-realistic virtual worlds for embodied AI. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://unrealzoo.site/">UnrealZoo</a></b> (🥉11 ·  ⭐ 390) - [ICCV 2025 Highlights] Large-scale photo-realistic virtual worlds for embodied AI. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
 - [GitHub](https://github.com/UnrealZoo/unrealzoo-gym) (👨‍💻 6 · 🔀 32 · ⏱️ 17.10.2026):
 
@@ -1078,7 +1078,7 @@ _Simulations made for training for AI-agents like reinforcement learning_
 	git clone https://github.com/UAIbot/UAIbotPy
 	```
 </details>
-<details><summary><b><a href="https://github.com/WhymustIhaveaname/elastra">Elastra</a></b> (🥉4 ·  ⭐ 1 · 🐣) - MuJoCo models of elastic surfaces, such as mattresses and trampolines, with code to train and test robot policies on.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/WhymustIhaveaname/elastra">Elastra</a></b> (🥉4 ·  ⭐ 2 · 🐣) - MuJoCo models of elastic surfaces, such as mattresses and trampolines, with code to train and test robot policies on.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/WhymustIhaveaname/elastra) (👨‍💻 2 · 🔀 1 · ⏱️ 16.12.2026):
 
@@ -1125,7 +1125,7 @@ _Robotic simulators build for other domains like automotive or space robotics_
 	git clone https://github.com/PKU-MARL/DexterousHands
 	```
 </details>
-<details><summary><b><a href="https://github.com/skim0119/gym-softrobot">gym-softrobot</a></b> (🥈13 ·  ⭐ 46 · 📉) - Softrobotics environment package for OpenAI Gymnasium. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/skim0119/gym-softrobot">gym-softrobot</a></b> (🥈13 ·  ⭐ 46) - Softrobotics environment package for OpenAI Gymnasium. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - [GitHub](https://github.com/skim0119/gym-softrobot) (🔀 9 · 📦 2 · 📋 8 - 25% open · ⏱️ 22.10.2026):
 
@@ -1145,9 +1145,9 @@ _Robotic simulators build for other domains like automotive or space robotics_
 	git clone https://github.com/graspit-simulator/graspit
 	```
 </details>
-<details><summary><b><a href="https://github.com/hello-robot/stretch_mujoco">Strech MuJoCo</a></b> (🥉11 ·  ⭐ 69) - This library provides a simulation stack for Stretch, built on MuJoCo. <code><a href="https://tldrlegal.com/search?q=BSD-3-Clause-Clear">BSD-3-Clause-Clear</a></code></summary>
+<details><summary><b><a href="https://github.com/hello-robot/stretch_mujoco">Strech MuJoCo</a></b> (🥉11 ·  ⭐ 70) - This library provides a simulation stack for Stretch, built on MuJoCo. <code><a href="https://tldrlegal.com/search?q=BSD-3-Clause-Clear">BSD-3-Clause-Clear</a></code></summary>
 
-- [GitHub](https://github.com/hello-robot/stretch_mujoco) (👨‍💻 8 · 🔀 29 · 📋 50 - 38% open · ⏱️ 07.10.2026):
+- [GitHub](https://github.com/hello-robot/stretch_mujoco) (👨‍💻 8 · 🔀 30 · 📋 50 - 38% open · ⏱️ 07.10.2026):
 
 	```
 	git clone https://github.com/hello-robot/stretch_mujoco
@@ -1155,7 +1155,7 @@ _Robotic simulators build for other domains like automotive or space robotics_
 </details>
 <details><summary><b><a href="https://github.com/tjards/multi-agent_sim">multi-agent_sim</a></b> (🥉10 ·  ⭐ 47) - Fully open architecture implementation of modern multi-agent swarming techniques. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/tjards/multi-agent_sim) (👨‍💻 2 · 🔀 7 · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/tjards/multi-agent_sim) (👨‍💻 2 · 🔀 7 · ⏱️ 28.12.2026):
 
 	```
 	git clone https://github.com/tjards/multi-agent_sim
@@ -1190,7 +1190,7 @@ _3D engines made for games but can be interfaced with robotic frameworks_
 
 <details><summary><b><a href="https://godotengine.org/">Godot</a></b> (🥇44 ·  ⭐ 120K) - Godot Engine Multi-platform 2D and 3D game engine. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/godotengine/godot) (👨‍💻 4.1K · 🔀 27K · 📥 31M · 📦 24 · 📋 65K - 20% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/godotengine/godot) (👨‍💻 4.1K · 🔀 28K · 📥 33M · 📦 24 · 📋 65K - 20% open · ⏱️ 27.12.2026):
 
 	```
 	git clone https://github.com/godotengine/godot
@@ -1198,7 +1198,7 @@ _3D engines made for games but can be interfaced with robotic frameworks_
 </details>
 <details><summary><b><a href="https://bevy.org/">Bevy</a></b> (🥈39 ·  ⭐ 51K) - A refreshingly simple data-driven game engine built in Rust. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/bevyengine/bevy) (👨‍💻 1.8K · 🔀 5.2K · 📦 27K · 📋 9.1K - 32% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/bevyengine/bevy) (👨‍💻 1.8K · 🔀 5.2K · 📦 27K · 📋 9.1K - 32% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/bevyengine/bevy
@@ -1206,7 +1206,7 @@ _3D engines made for games but can be interfaced with robotic frameworks_
 </details>
 <details><summary><b><a href="https://o3de.org/">O3DE</a></b> (🥈31 ·  ⭐ 10K) - Open 3D Engine (O3DE) is an Apache 2.0-licensed multi-platform 3D engine that enables developers and content creators.. <code><a href="https://tldrlegal.com/search?q=MIT%20and%20Apache-2">MIT and Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/o3de/o3de) (👨‍💻 360 · 🔀 2.6K · 📥 15K · 📋 8.1K - 42% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/o3de/o3de) (👨‍💻 360 · 🔀 2.6K · 📥 15K · 📋 8.1K - 42% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/o3de/o3de
@@ -1231,20 +1231,20 @@ _Physics Engines that simulate multi-joint dynamics, gravity etc_
 
 <details><summary><b><a href="https://drake.mit.edu/">Drake</a></b> (🥇33 ·  ⭐ 4.3K) - Model-based design and verification for robotics. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/RobotLocomotion/drake) (👨‍💻 290 · 🔀 1.3K · 📥 180K · 📋 6.9K - 8% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/RobotLocomotion/drake) (👨‍💻 300 · 🔀 1.3K · 📥 180K · 📋 6.9K - 8% open · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/RobotLocomotion/drake
 	```
 </details>
-<details><summary><b><a href="http://stack-of-tasks.github.io/pinocchio/">Pinocchio</a></b> (🥇32 ·  ⭐ 3.9K) - A fast and flexible implementation of Rigid Body Dynamics algorithms and their analytical derivatives. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code></summary>
+<details><summary><b><a href="http://stack-of-tasks.github.io/pinocchio/">Pinocchio</a></b> (🥇32 ·  ⭐ 4K) - A fast and flexible implementation of Rigid Body Dynamics algorithms and their analytical derivatives. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code></summary>
 
-- [GitHub](https://github.com/stack-of-tasks/pinocchio) (👨‍💻 130 · 🔀 570 · 📥 300K · 📋 1.2K - 9% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/stack-of-tasks/pinocchio) (👨‍💻 130 · 🔀 580 · 📥 310K · 📋 1.2K - 9% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/stack-of-tasks/pinocchio
 	```
-- [PyPi](https://pypi.org/project/pin) (📥 1M / month):
+- [PyPi](https://pypi.org/project/pin) (📥 910K / month):
 	```
 	pip install pin
 	```
@@ -1257,17 +1257,17 @@ _Physics Engines that simulate multi-joint dynamics, gravity etc_
 	git clone https://github.com/bulletphysics/bullet3
 	```
 </details>
-<details><summary><b><a href="https://projectchrono.org">Project CHRONO</a></b> (🥈27 ·  ⭐ 3.2K) - High-performance C++ library for multiphysics and multibody dynamics simulations. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://projectchrono.org">Project CHRONO</a></b> (🥈27 ·  ⭐ 3.3K) - High-performance C++ library for multiphysics and multibody dynamics simulations. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/projectchrono/chrono) (👨‍💻 160 · 🔀 640 · 📥 9.8K · 📋 430 - 3% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/projectchrono/chrono) (👨‍💻 160 · 🔀 650 · 📥 9.8K · 📋 430 - 2% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/projectchrono/chrono
 	```
 </details>
-<details><summary><b><a href="https://crates.io/crates/avian3d">Avian 3D</a></b> (🥈26 ·  ⭐ 3.3K) - ECS-driven 2D and 3D physics engine for the Bevy game engine. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://crates.io/crates/avian3d">Avian 3D</a></b> (🥈26 ·  ⭐ 3.4K) - ECS-driven 2D and 3D physics engine for the Bevy game engine. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/avianphysics/avian) (👨‍💻 97 · 🔀 320 · 📦 420 · 📋 430 - 44% open · ⏱️ 30.11.2026):
+- [GitHub](https://github.com/avianphysics/avian) (👨‍💻 97 · 🔀 320 · 📦 420 · 📋 440 - 44% open · ⏱️ 30.11.2026):
 
 	```
 	git clone https://github.com/Jondolf/avian
@@ -1275,15 +1275,15 @@ _Physics Engines that simulate multi-joint dynamics, gravity etc_
 </details>
 <details><summary><b><a href="https://github.com/JSBSim-Team/jsbsim">JSBSim</a></b> (🥈25 ·  ⭐ 2.4K) - An open source flight dynamics & control software library. <code><a href="https://tldrlegal.com/search?q=LGPL-2.1">LGPL-2.1</a></code></summary>
 
-- [GitHub](https://github.com/JSBSim-Team/jsbsim) (👨‍💻 90 · 🔀 630 · 📥 44K · 📋 390 - 11% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/JSBSim-Team/jsbsim) (👨‍💻 93 · 🔀 640 · 📥 44K · 📋 390 - 10% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/JSBSim-Team/jsbsim
 	```
 </details>
-<details><summary><b><a href="https://github.com/google-deepmind/mujoco_warp">MuJoCo Wrap</a></b> (🥈25 ·  ⭐ 1.7K) - GPU-optimized version of the MuJoCo physics simulator, designed for NVIDIA hardware. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/google-deepmind/mujoco_warp">MuJoCo Wrap</a></b> (🥈25 ·  ⭐ 1.8K) - GPU-optimized version of the MuJoCo physics simulator, designed for NVIDIA hardware. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/google-deepmind/mujoco_warp) (👨‍💻 85 · 🔀 320 · 📋 410 - 10% open · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/google-deepmind/mujoco_warp) (👨‍💻 85 · 🔀 340 · 📋 420 - 11% open · ⏱️ 21.12.2026):
 
 	```
 	git clone https://github.com/google-deepmind/mujoco_warp
@@ -1291,7 +1291,7 @@ _Physics Engines that simulate multi-joint dynamics, gravity etc_
 </details>
 <details><summary><b><a href="http://dartsim.github.io/">DART</a></b> (🥈25 ·  ⭐ 1.2K) - DART: Dynamic Animation and Robotics Toolkit. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code></summary>
 
-- [GitHub](https://github.com/dartsim/dart) (👨‍💻 83 · 🔀 300 · 📥 95 · 📦 9 · 📋 750 - 0% open · ⏱️ 20.12.2026):
+- [GitHub](https://github.com/dartsim/dart) (👨‍💻 83 · 🔀 300 · 📥 110 · 📦 9 · 📋 760 - 0% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/dartsim/dart
@@ -1307,7 +1307,7 @@ _Physics Engines that simulate multi-joint dynamics, gravity etc_
 </details>
 <details><summary><b><a href="https://simtk.org/home/simbody">Simbody</a></b> (🥉22 ·  ⭐ 2.6K) - High-performance C++ multibody dynamics/physics library for simulating articulated biomechanical and mechanical.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/simbody/simbody) (👨‍💻 72 · 🔀 490 · 📋 350 - 39% open · ⏱️ 21.12.2026):
+- [GitHub](https://github.com/simbody/simbody) (👨‍💻 73 · 🔀 490 · 📋 350 - 38% open · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/simbody/simbody
@@ -1315,15 +1315,15 @@ _Physics Engines that simulate multi-joint dynamics, gravity etc_
 </details>
 <details><summary><b><a href="https://nvidia-omniverse.github.io/PhysX/">PhysX 5</a></b> (🥉21 ·  ⭐ 4.9K) - NVIDIA PhysX SDK. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/NVIDIA-Omniverse/PhysX) (👨‍💻 11 · 🔀 640 · 📥 210K · 📋 270 - 42% open · ⏱️ 30.11.2026):
+- [GitHub](https://github.com/NVIDIA-Omniverse/PhysX) (👨‍💻 11 · 🔀 650 · 📥 220K · 📋 280 - 43% open · ⏱️ 30.11.2026):
 
 	```
 	git clone https://github.com/NVIDIA-Omniverse/PhysX
 	```
 </details>
-<details><summary><b><a href="https://gazebosim.org/">TPE (part of gz-physics)</a></b> (🥉16 ·  ⭐ 98) - Abstract physics interface designed to support simulation and rapid development of robot applications. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://gazebosim.org/">TPE (part of gz-physics)</a></b> (🥉16 ·  ⭐ 99) - Abstract physics interface designed to support simulation and rapid development of robot applications. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/gazebosim/gz-physics) (👨‍💻 71 · 🔀 96 · 📋 220 - 47% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/gazebosim/gz-physics) (👨‍💻 71 · 🔀 100 · 📋 220 - 47% open · ⏱️ 22.12.2026):
 
 	```
 	git clone https://github.com/gazebosim/gz-physics
@@ -1355,7 +1355,7 @@ _Physics Engines that simulate multi-joint dynamics, gravity etc_
 </details>
 <details><summary><b><a href="https://github.com/NVIDIAGameWorks/FleX">FleX</a></b> (🥉9 ·  ⭐ 820 · 💤) -  <code><a href="https://tldrlegal.com/search?q=Nvidia%20Software%20License">Nvidia Software License</a></code></summary>
 
-- [GitHub](https://github.com/NVIDIAGameWorks/FleX) (👨‍💻 2 · 🔀 120 · 📋 140 - 68% open · ⏱️ 15.04.2021):
+- [GitHub](https://github.com/NVIDIAGameWorks/FleX) (👨‍💻 2 · 🔀 110 · 📋 140 - 68% open · ⏱️ 15.04.2021):
 
 	```
 	git clone https://github.com/NVIDIAGameWorks/FleX
@@ -1397,9 +1397,9 @@ _Physics Engines that simulate multi-joint dynamics, gravity etc_
 
 _Rendering engines for robotic simulators_
 
-<details><summary><b><a href="https://cyberbotics.com/">Wren (Webots)</a></b> (🥇32 ·  ⭐ 4.8K · 📈) - Webots Robot Simulator. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://cyberbotics.com/">Wren (Webots)</a></b> (🥇32 ·  ⭐ 4.9K) - Webots Robot Simulator. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/cyberbotics/webots) (👨‍💻 170 · 🔀 2K · 📥 2.1M · 📋 1.9K - 10% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/cyberbotics/webots) (👨‍💻 170 · 🔀 2K · 📥 2.1M · 📋 1.9K - 10% open · ⏱️ 24.12.2026):
 
 	```
 	git clone https://github.com/cyberbotics/webots
@@ -1407,7 +1407,7 @@ _Rendering engines for robotic simulators_
 </details>
 <details><summary><b><a href="https://docs.o3de.org/docs/atom-guide/">Atom</a></b> (🥈31 ·  ⭐ 10K) - Open 3D Engine (O3DE) is an Apache 2.0-licensed multi-platform 3D engine that enables developers and content creators.. <code><a href="https://tldrlegal.com/search?q=Apache-2.0%20and%20MIT">Apache-2.0 and MIT</a></code></summary>
 
-- [GitHub](https://github.com/o3de/o3de) (👨‍💻 360 · 🔀 2.6K · 📥 15K · 📋 8.1K - 42% open · ⏱️ 23.12.2026):
+- [GitHub](https://github.com/o3de/o3de) (👨‍💻 360 · 🔀 2.6K · 📥 15K · 📋 8.1K - 42% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/o3de/o3de
@@ -1415,7 +1415,7 @@ _Rendering engines for robotic simulators_
 </details>
 <details><summary><b><a href="https://www.ogre3d.org/">OGRE</a></b> (🥈28 ·  ⭐ 4.7K) - high-performance rendering backend (C++, Python, C#, Java). <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/OGRECave/ogre) (👨‍💻 350 · 🔀 1K · 📥 3.8K · 📋 980 - 13% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/OGRECave/ogre) (👨‍💻 360 · 🔀 1K · 📥 3.8K · 📋 980 - 12% open · ⏱️ 29.12.2026):
 
 	```
 	git clone https://github.com/OGRECave/ogre
@@ -1428,14 +1428,14 @@ _Rendering engines for robotic simulators_
 	```
 	git clone https://github.com/mmatl/pyrender
 	```
-- [PyPi](https://pypi.org/project/pyrender) (📥 410K / month):
+- [PyPi](https://pypi.org/project/pyrender) (📥 390K / month):
 	```
 	pip install pyrender
 	```
 </details>
 <details><summary><b><a href="https://www.khronos.org/">Vulkan</a></b> (🥉24 ·  ⭐ 3.8K) - Open-Source Vulkan C++ API. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/KhronosGroup/Vulkan-Hpp) (👨‍💻 110 · 🔀 370 · 📋 740 - 2% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/KhronosGroup/Vulkan-Hpp) (👨‍💻 110 · 🔀 370 · 📋 740 - 2% open · ⏱️ 26.12.2026):
 
 	```
 	git clone https://github.com/KhronosGroup/Vulkan-Hpp
@@ -1443,7 +1443,7 @@ _Rendering engines for robotic simulators_
 </details>
 <details><summary><b><a href="https://www.khronos.org/">OpenGL</a></b> (🥉24 ·  ⭐ 3.8K) - Open-Source Vulkan C++ API. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/KhronosGroup/Vulkan-Hpp) (👨‍💻 110 · 🔀 370 · 📋 740 - 2% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/KhronosGroup/Vulkan-Hpp) (👨‍💻 110 · 🔀 370 · 📋 740 - 2% open · ⏱️ 26.12.2026):
 
 	```
 	git clone https://github.com/KhronosGroup/Vulkan-Hpp
@@ -1463,14 +1463,14 @@ _Rendering engines for robotic simulators_
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://highway-env.farama.org/">HighwayEnv</a></b> (🥇32 ·  ⭐ 3.4K · 📈) - A collection of environments for autonomous driving and tactical decision-making tasks. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://highway-env.farama.org/">HighwayEnv</a></b> (🥇32 ·  ⭐ 3.4K) - A collection of environments for autonomous driving and tactical decision-making tasks. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/Farama-Foundation/HighwayEnv) (👨‍💻 68 · 🔀 870 · 📦 320 · 📋 590 - 4% open · ⏱️ 22.12.2026):
+- [GitHub](https://github.com/Farama-Foundation/HighwayEnv) (👨‍💻 69 · 🔀 880 · 📦 320 · 📋 600 - 5% open · ⏱️ 30.12.2026):
 
 	```
 	git clone https://github.com/Farama-Foundation/HighwayEnv
 	```
-- [PyPi](https://pypi.org/project/highway-env) (📥 8.7K / month):
+- [PyPi](https://pypi.org/project/highway-env) (📥 8.8K / month):
 	```
 	pip install highway-env
 	```
