@@ -917,3 +917,8 @@ projects:
      github_id: robosimstudio/robosimstudio
      homepage: https://robosimstudio.github.io/
      category: robotics
+   - name: ShramkoGSFPV
+     github_id: AndriiShramko/ShramkoGSFPV
+     homepage: https://gsfpv.flyreelstudio.eu
+     category: aerial
+     license: MIT
